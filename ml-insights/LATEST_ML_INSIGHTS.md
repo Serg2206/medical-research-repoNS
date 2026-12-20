@@ -1,6 +1,6 @@
 # 🧠 ML Pattern Learning Report
 
-**Дата:** 2026-12-13 18:49:14
+**Дата:** 2026-12-20 09:54:32
 
 **Проанализировано коммитов:** 100
 
@@ -18,8 +18,8 @@
 - `ml-insights/LATEST_ML_INSIGHTS.md`: 9 изменений
 - `ml-models/category_classifier.pkl`: 5 изменений
 - `ml-models/severity_classifier.pkl`: 5 изменений
-- `ai-reports/code-analysis-20261213-165719.json`: 1 изменений
-- `ai-reports/code-analysis-20261212-173948.json`: 1 изменений
+- `ai-reports/code-analysis-20261220-085719.json`: 1 изменений
+- `ai-reports/code-analysis-20261219-085120.json`: 1 изменений
 
 ---
 *Автоматически сгенерировано ML Pattern Learning System*
