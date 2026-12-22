@@ -1,22 +1,12 @@
 # 🤖 AI Code Analysis Report
 
-**Дата:** 2026-12-21 10:00:14
+**Дата:** 2026-12-22 09:47:02
 
 **Проанализировано файлов:** 5
 
-## 📁 prepare_data.py
+## 📁 infer.py
 
-**Строк кода:** 53
-
-### 🎯 AI Рекомендации:
-
-Ошибка анализа: Error code: 404 - The model `gpt-4` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations
-
----
-
-## 📁 main.py
-
-**Строк кода:** 111
+**Строк кода:** 35
 
 ### 🎯 AI Рекомендации:
 
@@ -34,9 +24,19 @@
 
 ---
 
-## 📁 infer.py
+## 📁 main.py
 
-**Строк кода:** 35
+**Строк кода:** 111
+
+### 🎯 AI Рекомендации:
+
+Ошибка анализа: Error code: 404 - The model `gpt-4` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations
+
+---
+
+## 📁 prepare_data.py
+
+**Строк кода:** 53
 
 ### 🎯 AI Рекомендации:
 
